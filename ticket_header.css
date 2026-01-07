@@ -1,0 +1,87 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.header {
+    height: 60px;
+    background-color: #222;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.body {
+    max-width: 900px;
+    margin: auto;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.Movie_cards {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Movie_cards:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.Movie_cards img {
+    border-radius: 8px;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.movie-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.movie-details h2 {
+    margin: 0 0 6px 0;
+    color: #000;
+}
+
+.movie-details h4 {
+    margin: 2px 0;
+    color: #666;
+    font-weight: normal;
+}
+
+.movie-details button {
+    margin-top: 10px;
+    width: fit-content;
+    padding: 10px 16px;
+    font-size: 15px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.movie-details button:hover {
+    background-color: #ff0a16;
+}
+
